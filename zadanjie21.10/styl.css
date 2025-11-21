@@ -1,0 +1,73 @@
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+    }
+
+    header {
+        background-color: white;
+        padding: 20px;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .banner {
+        width: 100%;
+        height: 180px;
+        background: url("klawiatura.jpg");
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .strony {
+        background: #363636;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .strony a{
+        background: white;
+        padding: 10px 25px;
+        margin: 10px;
+        border-radius: 20px;
+        color: black;
+        font-weight: bold;
+    } 
+    table {
+        width: 60%;
+        margin: 20px auto;
+        background: white;
+    }
+
+    table th, td {
+        border: 1px solid #afaeae;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .nagtablicy {
+        width: 60%;
+        margin: 30px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .kontakt {
+        width: 60%;
+        margin: 10px ;
+        background: white;
+        padding: 15px;
+        border: 1px solid #c5c5c5;
+    }
+
+    footer {
+        background: #3d3838;
+        color: white;
+        text-align: center;
+        padding: 50px;
+        margin-top: 50px;
+    }
